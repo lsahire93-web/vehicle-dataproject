@@ -12,3 +12,6 @@ print(rdd_from_file.collect())
 rdd2 = sc.parallelize([1, 2, 3, 4, 5])
 squared_rdd = rdd2.map(lambda x: x**2)
 print(squared_rdd.collect())   
+
+filtered_rdd = rdd2.filter(lambda x: x % 2 == 0)
+print(filtered_rdd.collect())
